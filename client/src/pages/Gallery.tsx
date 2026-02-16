@@ -378,12 +378,12 @@ export default function Gallery() {
           </div>
         ) : rowsWithImages.length === 0 ? (
           <div className="py-24 text-center">
-            <div className="w-16 h-16 rounded-full bg-muted mx-auto mb-4 flex items-center justify-center">
-              <Plus className="w-8 h-8 text-muted-foreground" />
+            <div className="w-16 h-16 rounded-full bg-green-500 mx-auto mb-4 flex items-center justify-center">
+              <Plus className="w-8 h-8 text-white" />
             </div>
             <h2 className="text-lg font-semibold mb-2">No rows yet</h2>
             <p className="text-muted-foreground mb-6">Create your first row to start adding images</p>
-            <Button onClick={() => setAddRowDialog(true)} data-testid="button-create-first-row">
+            <Button onClick={() => setAddRowDialog(true)} className="bg-green-500 hover:bg-green-600 text-white" data-testid="button-create-first-row">
               <Plus className="w-4 h-4 mr-2" />
               Create Row
             </Button>
@@ -404,7 +404,7 @@ export default function Gallery() {
               />
             ))}
             <div className="py-8 px-8">
-              <Button onClick={() => setAddRowDialog(true)} variant="outline" className="w-full" data-testid="button-add-row">
+              <Button onClick={() => setAddRowDialog(true)} variant="outline" className="w-full border-green-500 text-green-600 hover:bg-green-50 hover:text-green-700" data-testid="button-add-row">
                 <Plus className="w-4 h-4 mr-2" />
                 Add New Row
               </Button>

@@ -92,7 +92,7 @@ export function PageTabs({ pages, activePage, onPageChange, onAddPage, onEditPag
           variant="ghost"
           size="icon"
           onClick={onAddPage}
-          className="flex-shrink-0 w-8 h-8 rounded-full"
+          className="flex-shrink-0 w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white"
           data-testid="button-add-page-tab"
         >
           <Plus className="w-4 h-4" />

@@ -224,12 +224,12 @@ export function HorizontalScrollRow({
             onClick={onAddImage}
             data-testid="button-add-image-card"
           >
-            <Card className="aspect-square border-2 border-dashed border-border hover-elevate active-elevate-2 transition-all duration-300 flex items-center justify-center">
+            <Card className="aspect-square border-2 border-dashed border-green-500 hover-elevate active-elevate-2 transition-all duration-300 flex items-center justify-center">
               <div className="text-center">
-                <div className="w-12 h-12 rounded-full bg-muted mx-auto mb-2 flex items-center justify-center">
-                  <span className="text-2xl text-muted-foreground">+</span>
+                <div className="w-12 h-12 rounded-full bg-green-500 mx-auto mb-2 flex items-center justify-center">
+                  <span className="text-2xl text-white">+</span>
                 </div>
-                <p className="text-sm text-muted-foreground">Add Image</p>
+                <p className="text-sm text-green-600 font-medium">Add Image</p>
               </div>
             </Card>
           </div>
